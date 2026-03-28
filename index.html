@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Stays | Book Your Dream Room</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Luxury Stays</h1>
+            <p>Where every moment becomes a memory</p>
+        </header>
+
+        <div class="main-content">
+            <div class="booking-form">
+                <h2>Book Your Dream Room</h2>
+                <form id="bookingForm" action="process.php" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkin">Check-in Date</label>
+                        <input type="date" id="checkin" name="checkin" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkout">Check-out Date</label>
+                        <input type="date" id="checkout" name="checkout" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="roomtype">Room Type</label>
+                        <select id="roomtype" name="roomtype" required>
+                            <option value="">Select Room Type</option>
+                            <option value="Deluxe">Deluxe Room (₹5,000/night)</option>
+                            <option value="Executive">Executive Suite (₹8,000/night)</option>
+                            <option value="Presidential">Presidential Suite (₹15,000/night)</option>
+                            <option value="Special Room">Special Room (₹12,000/night)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="special">Special Requests</label>
+                        <textarea id="special" name="special" placeholder="Flowers, champagne, etc."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Book Now <i class="fas fa-heart"></i></button>
+                </form>
+            </div>
+
+            <div class="room-gallery">
+                <h2>Our Rooms</h2>
+                <div class="room-images">
+                    <div class="room-card" data-room="Deluxe">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aG90ZWwlMjBkZWx1eGUlMjByb29tfGVufDB8fDB8fHww&auto=format&fit=crop&w=500&q=60" alt="Deluxe Room">
+                        <h3>Deluxe Room</h3>
+                        <p>₹5,000/night</p>
+                    </div>
+                    <div class="room-card" data-room="Presidential">
+                        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461" alt="Presidential Suite">
+                        <h3>Presidential Suite</h3>
+                        <p>₹15,000/night</p>
+                    </div>
+                    <div class="room-card" data-room="Special Room">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" alt="Special Room">
+                        <h3>Special Room</h3>
+                        <p>₹12,000/night</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Made with <i class="fas fa-heart"></i> for you</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
